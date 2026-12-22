@@ -11,9 +11,9 @@ Exploring how price varies by neighbourhood and capacity, and how host sign-ups 
 - In Elysee, larger listings generally cost more, though some capacities have very few listings.
 - Listings whose hosts joined each year **peaked in 2015**, then fell sharply.
 
-![Average price by neighbourhood](images/price_by_neighbourhood.png)
-![Average price by capacity in Elysee](images/price_by_capacity.png)
-![Listings by host join year](images/new_hosts_by_year.png)
+![Average price by neighbourhood](image/price_by_neighbourhood.png)
+![Average price by capacity in Elysee](image/price_by_capacity.png)
+![Listings by host join year](image/new_hosts_by_year.png)
 
 ## Limitations
 
